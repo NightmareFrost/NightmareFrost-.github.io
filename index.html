@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mano pirmas HTML puslapis</title>
+  <meta name="description" content="Povilas Verbickas – HTML užduotis" />
+  <style>
+
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; line-height: 1.6; margin: 2rem; }
+    .container { border: 2px dashed #aaa; padding: 1rem 1.25rem; border-radius: 12px; background: #fafafa; }
+    img { max-width: 100%; height: auto; border-radius: 10px; }
+  </style>
+</head>
+<body>
+  <!--
+    Studentas: Povilas Verbickas
+    Grupė: EDif-24/1
+    Data: 2004-02-09
+  -->
+
+  <!-- 5a. Antraštės -->
+  <h1>Povilas Verbickas</h1>
+  <h5>Studijų programa: Dirbtinio intelekto sistema</h5>
+
+  <!-- 5b–5d ir 5f. Div konteineris su pastraipa, nuoroda ir paveikslėliu -->
+  <div class="container">
+  <!-- 5b. Pastraipa -->
+  <p>
+    Laisvalaikiu mėgstu žaisti <strong>video žaidimus</strong>, žaisti <strong>tinklinį</strong> ir <strong>vairuoti</strong>.
+  </p>
+
+  <!-- 5c. Nuoroda -->
+  <p>
+    Naudinga mokymosi nuoroda:
+    <a href="https://www.w3schools.com/html/" target="_blank" rel="noopener">
+      HTML pamokos – w3schools
+    </a>
+  </p>
+
+  <!-- 5d. Paveikslėlis -->
+  <figure>
+    <img src="images/dream-job.jpg" alt="Mano svajonių darbo poziciją atspindintis paveikslėlis" />
+    <figcaption></figcaption>
+  </figure>
+</div>
+
+
+ <!-- 5e. Sąrašai -->
+<h2>Dominančios sritys</h2>
+<ol>
+  <li>Mašinų elektrika</li>
+  <li>Dirbtinis intelektas</li>
+  <li>Programavimas</li>
+</ol>
+
+<h2>Technologijos, kurias noriu išmokti</h2>
+<ul>
+  <li>Mašinų programavimas</li>
+  <li>Mašinų modernizavimas</li>
+  <li>DI kūrimas</li>
+</ul>
+
+  <!-- Papildoma: nuoroda atgal į viršų -->
+  <p><a href="#top">Į viršų ↑</a></p>
+</body>
+</html>
+
+<!-- Papildoma užduotis -->
+
+<h2>Papildoma užduotis</h2>
+
+<!-- 1a. Numeruotame sąraše pirmą elementą paryškiname <strong>, o antrą <b> -->
+<ol>
+  <li><strong>Mašinų elektrika</strong></li> <!-- <strong> semantiškai parodo svarbą -->
+  <li><b>Dirbtinis intelektas</b></li> <!-- <b> tik vizualiai paryškina, bet nesuteikia semantikos -->
+  <li>Programavimas</li>
+</ol>
+
+<!-- <strong> parodo semantinę svarbą (paieškos sistemos ir skaitytuvai mato kaip svarbų tekstą),
+<b> tik pakeičia vizualų stilių, bet nesuteikia svarbos. -->
+    
+
+<!-- 1b. NENumeruotame sąraše pirmą elementą pavaizduojame pasviruoju šriftu su <em>,
+       o antrą elementą su <i> -->
+<ul>
+  <li><em>Mašinų programavimas</em></li> <!-- <em> semantiškai pabrėžia -->
+  <li><i>Mašinų modernizavimas</i></li> <!-- <i> tik stilistinis kursyvas -->
+  <li>DI kūrimas</li>
+</ul>
+
+<!-- <em> turi semantinę reikšmę — naudojama pabrėžimui, skaito ekrano skaitytuvai,
+<i> tik vizualiai pritaiko kursyvą, be semantikos. -->
+
+
+<!-- 1c. Pastraipa su <u> (pabraukta) ir paaiškinimas -->
+<p>
+  <u>Pavyzdinė pastraipa, kurioje naudojamas pabraukimas su &lt;u&gt; žyme.</u>
+</p>
+
+<!-- <u> žymė vizualiai pabraukia tekstą, tačiau ši forma gali būti klaidinanti,
+nes žiniatinklyje pabraukimas dažniausiai asocijuojamas su nuorodomis.
+Todėl semantiškai ji netinkama — geriau naudoti CSS stilius (text-decoration). -->
